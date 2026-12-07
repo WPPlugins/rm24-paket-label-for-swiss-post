@@ -1,0 +1,19 @@
+/* RM24 Paket-Label for Swiss Post – admin */
+.rm24-spl-print select { width: 100%; max-width: 100%; }
+.rm24-spl-address { margin-top: 0; padding: 8px 10px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; line-height: 1.5; }
+.rm24-spl-grid { display: grid; gap: 4px; max-width: 160px; margin: 6px 0 12px; padding: 6px; background: #fff; border: 1px solid #cbd5e1; border-radius: 3px; aspect-ratio: 210 / 297; }
+.rm24-spl-cell { border: 1px dashed #94a3b8; background: #f8fafc; border-radius: 2px; cursor: pointer; font-size: 11px; color: #64748b; padding: 0; min-height: 22px; }
+.rm24-spl-cell.is-used { background: #e2e8f0; color: #94a3b8; text-decoration: line-through; }
+.rm24-spl-cell.is-start { border: 2px solid #0090bb; background: #e6f6f9; color: #00779b; font-weight: 700; }
+.rm24-spl-cell:focus { outline: 2px solid #0090bb; outline-offset: 1px; }
+.rm24-spl-go { width: 100%; justify-content: center; text-align: center; }
+.rm24-spl .rm24-spl-go { width: auto; }
+.rm24-spl-pro-hint { margin-bottom: 0; font-size: 12px; }
+.rm24-spl-pro-hint .rm24-badge { display: inline-block; margin: 0 4px 0 0; padding: 1px 6px; font-size: 10px; font-weight: 700; border-radius: 12px; background: #fef3c7; color: #92400e; border: 1px solid #fde68a; }
+.rm24-spl-inline { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.rm24-spl-inline .description { flex-basis: 100%; }
+.rm24-spl-country { width: 48px; text-transform: uppercase; }
+.rm24-spl-check { display: block; margin-bottom: 6px; }
+.rm24-spl-columns { max-width: 420px; }
+.rm24-spl-tracking { padding: 8px 10px; background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 4px; }
+.rm24-spl-tracking code { background: none; padding: 0; font-weight: 700; }

@@ -1,0 +1,193 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: rm24-paket-label-for-swiss-post\n"
+"Report-Msgid-Bugs-To: https://rm24.ch\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de_DE_formal\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: rm24-paket-label-for-swiss-post\n"
+
+msgid "A4 sheet with 4 labels, 105 × 148 mm (e.g. HERMA 5063)"
+msgstr "A4-Bogen mit 4 Etiketten, 105 × 148 mm (z. B. HERMA 5063)"
+
+msgid "A4 sheet with 8 labels, 105 × 74 mm (e.g. HERMA 5062)"
+msgstr "A4-Bogen mit 8 Etiketten, 105 × 74 mm (z. B. HERMA 5062)"
+
+msgid "Activate"
+msgstr "Aktivieren"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "All RM24 plugins"
+msgstr "Alle RM24-Plugins"
+
+msgid "All available RM24 plugins are already installed."
+msgstr "Alle verfügbaren RM24-Plugins sind bereits installiert."
+
+msgid "All installed RM24 plugins at a glance."
+msgstr "Alle installierten RM24-Plugins auf einen Blick."
+
+msgid "City"
+msgstr "Ort"
+
+msgid "Click the first free label of your sheet."
+msgstr "Klicken Sie auf die erste freie Etikette Ihres Bogens."
+
+msgid "Company"
+msgstr "Firma"
+
+msgid "Contact person"
+msgstr "Ansprechperson"
+
+msgid "Content"
+msgstr "Inhalt"
+
+msgid "Country code"
+msgstr "Ländercode"
+
+msgid "Default label sheet"
+msgstr "Standard-Etikettenbogen"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Email"
+msgstr "E-Mail"
+
+msgid "Franked Swiss Post labels with tracking number"
+msgstr "Frankierte Post-Etiketten mit Sendungsnummer"
+
+msgid "Franked labels with tracking number"
+msgstr "Frankierte Etiketten mit Sendungsnummer"
+
+msgid "Get PRO"
+msgstr "PRO holen"
+
+msgid "Horizontal (mm)"
+msgstr "Horizontal (mm)"
+
+msgid "If the print is shifted, move it here. Positive values move it to the right and down. Always print the PDF at 100 % (actual size)."
+msgstr "Ist der Druck verschoben, korrigieren Sie ihn hier. Positive Werte verschieben nach rechts bzw. nach unten. Das PDF immer in 100 % (tatsächliche Größe) drucken."
+
+msgid "Installed, not active"
+msgstr "Installiert, nicht aktiv"
+
+msgid "Label sheet"
+msgstr "Etikettenbogen"
+
+msgid "Labels"
+msgstr "Etiketten"
+
+msgid "Load the list of further RM24 plugins from rm24.ch. Only the list is requested; no data about your site is sent."
+msgstr "Liste weiterer RM24-Plugins von rm24.ch laden. Es wird nur die Liste abgerufen; Daten über Ihre Website werden nicht übermittelt."
+
+msgid "More RM24 plugins"
+msgstr "Weitere RM24-Plugins"
+
+msgid "No active RM24 plugins."
+msgstr "Keine aktiven RM24-Plugins."
+
+msgid "No orders selected."
+msgstr "Keine Bestellungen ausgewählt."
+
+msgid "Order %s"
+msgstr "Bestellung %s"
+
+msgid "Order number"
+msgstr "Bestellnummer"
+
+msgid "Overview"
+msgstr "Übersicht"
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "Phone number of the recipient"
+msgstr "Telefonnummer des Empfängers"
+
+msgid "Postcode"
+msgstr "PLZ"
+
+msgid "Postcode and city"
+msgstr "PLZ und Ort"
+
+msgid "Print address labels for your WooCommerce orders on A4 label sheets – single or for many orders at once, with free start position for partly used sheets."
+msgstr "Adressetiketten für WooCommerce-Bestellungen auf A4-Etikettenbögen drucken – einzeln oder für viele Bestellungen auf einmal, mit frei wählbarer Startposition für angebrauchte Bögen."
+
+msgid "Print address labels for your WooCommerce orders on A4 label sheets."
+msgstr "Adressetiketten für Ihre WooCommerce-Bestellungen auf A4-Etikettenbögen drucken."
+
+msgid "Print label (PDF)"
+msgstr "Etikette drucken (PDF)"
+
+msgid "Print labels"
+msgstr "Etiketten drucken"
+
+msgid "Print labels (PDF)"
+msgstr "Etiketten drucken (PDF)"
+
+msgid "Print shipping labels"
+msgstr "Versandetiketten drucken"
+
+msgid "Printed in small letters above the recipient on every label."
+msgstr "Wird auf jeder Etikette klein über dem Empfänger gedruckt."
+
+msgid "Printer calibration"
+msgstr "Druckerkalibrierung"
+
+msgid "RM24 Overview"
+msgstr "RM24 Übersicht"
+
+msgid "RM24 Paket-Label for Swiss Post"
+msgstr "RM24 Paket-Label for Swiss Post"
+
+msgid "RM24 Paket-Label for Swiss Post PRO creates franked parcel labels with barcode and tracking number directly through the Swiss Post interface (PostPac Priority, Economy, bulky goods, signature) and sends the tracking link to your customers."
+msgstr "RM24 Paket-Label for Swiss Post PRO erstellt frankierte Paketetiketten mit Barcode und Sendungsnummer direkt über die Schnittstelle der Post (PostPac Priority, Economy, Sperrgut, Signature) und sendet Ihren Kunden den Sendungsverfolgungs-Link."
+
+msgid "Save changes"
+msgstr "Änderungen speichern"
+
+msgid "Selected orders: %d"
+msgstr "Ausgewählte Bestellungen: %d"
+
+msgid "Sender"
+msgstr "Absender"
+
+msgid "Sender line"
+msgstr "Absenderzeile"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Shipping label"
+msgstr "Versandetikette"
+
+msgid "Shipping labels"
+msgstr "Versandetiketten"
+
+msgid "Show more RM24 plugins"
+msgstr "Weitere RM24-Plugins anzeigen"
+
+msgid "Start at position"
+msgstr "Start bei Position"
+
+msgid "Street and number"
+msgstr "Strasse und Nr."
+
+msgid "Swiss Post labels"
+msgstr "Post-Etiketten"
+
+msgid "The labels could not be created"
+msgstr "Die Etiketten konnten nicht erstellt werden"
+
+msgid "This order has no address."
+msgstr "Diese Bestellung hat keine Adresse."
+
+msgid "Vertical (mm)"
+msgstr "Vertikal (mm)"
+
+msgid "You are not allowed to do this."
+msgstr "Sie dürfen diese Aktion nicht ausführen."
